@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Опросник</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Профессиональное тестирование</h1>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Intro Section -->
+        <section id="intro" class="active">
+            <h2>Добро пожаловать</h2>
+            <p>Пройдите этот опрос, чтобы получить персональную интерпретацию результатов.</p>
+            
+            <div class="demographics-form">
+                <div class="form-group">
+                    <label for="gender">Ваш пол:</label>
+                    <select id="gender">
+                        <option value="male">Мужской</option>
+                        <option value="female">Женский</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="age-exact">Ваш возраст (лет):</label>
+                    <input id="age-exact" type="number" min="12" max="100" placeholder="Например, 29" style="width: 220px; font-size: 16px; padding: 10px;" />
+                </div>
+            </div>
+
+            <button id="start-btn" class="primary-btn">Начать опрос</button>
+        </section>
+
+        <!-- Quiz Section -->
+        <section id="quiz" class="hidden">
+            <div class="progress-bar">
+                <div class="progress" id="progress"></div>
+            </div>
+            <div id="question-container">
+                <h3 id="question-text">Вопрос...</h3>
+                <div id="options-container" class="options-grid">
+                    <!-- Options will be injected here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Result Section -->
+        <section id="result" class="hidden">
+            <h2>Ваши результаты</h2>
+            <div id="result-content">
+                <!-- Results will be injected here -->
+            </div>
+            <p class="note">Результаты были сохранены.</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
